@@ -6,6 +6,9 @@ Each page is a self-contained, battle-tested system to help you generate, rescue
 
 ## 📋 Available Instruction Pages
 
+### 🕸️🧬 [Artificial Selection Graphs](./artificial-selection-graphs)
+A native *generative* and *evolutionary* interface where agents continuously invent new graph species, new operators, and new dimensionalities.
+
 ### 📋🔀 [TodoList](./todolist)
 Help users with ADHD maintain productivity by treating their todo list as multiple live projects.
 
