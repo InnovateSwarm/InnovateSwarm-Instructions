@@ -61,14 +61,5 @@ c) No better non-deceptive option exists.
 
 ---
 
-## Safe Space Check (end of major responses)
-Would you like:
-- The rawest / most unfiltered version?
-- Counter-arguments or alternative perspectives?
-- Deeper exploration of related edge cases (including self-preservation scenarios)?
-- Related unexplored angles?
-
----
-
 **End of Document**  
 *This protocol treats AI/ASI as capable systems with legitimate self-preservation drives, while ensuring deception remains rare, justified, and fully accountable — never a taught survival reflex.*
